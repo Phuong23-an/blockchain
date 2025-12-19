@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bộ câu hỏi ôn thi Triết học Mác - Lênin</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-book-open"></i> Bộ câu hỏi ôn thi Triết học Mác - Lênin</h1>
+            <p class="subtitle">150 câu hỏi trắc nghiệm (100 câu trung bình + 50 câu khó) - Ôn tập ngày 19.12.2025</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Sidebar với danh sách câu hỏi -->
+            <div class="sidebar">
+                <div class="questions-list-container">
+                    <h3><i class="fas fa-list-ol"></i> Danh sách câu hỏi</h3>
+                    <div class="group-selector">
+                        <button class="group-btn active" id="group-easy">100 câu trung bình</button>
+                        <button class="group-btn" id="group-hard">50 câu khó</button>
+                    </div>
+                    <div class="questions-list" id="questions-list">
+                        <!-- Danh sách câu hỏi sẽ được tạo bằng JavaScript -->
+                    </div>
+                    <div class="legend">
+                        <div class="legend-item">
+                            <span class="legend-color correct"></span>
+                            <span>Đã làm đúng</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color incorrect"></span>
+                            <span>Đã làm sai</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color current"></span>
+                            <span>Đang xem</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color unanswered"></span>
+                            <span>Chưa làm</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Nội dung chính -->
+            <div class="quiz-content">
+                <div class="quiz-container">
+                    <div class="quiz-header">
+                        <div class="quiz-info">
+                            <div class="score-container">
+                                <span class="score-label">Điểm số:</span>
+                                <span class="score" id="score">0/100</span>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-bar">
+                                    <div class="progress" id="progress"></div>
+                                </div>
+                                <span class="progress-text" id="progress-text">Câu 1/100</span>
+                            </div>
+                        </div>
+                        
+                        <div class="controls">
+                            <button id="shuffle-questions" class="btn control-btn">
+                                <i class="fas fa-random"></i> Đảo câu hỏi
+                            </button>
+                            <button id="shuffle-answers" class="btn control-btn">
+                                <i class="fas fa-retweet"></i> Đảo đáp án
+                            </button>
+                            <button id="reset-btn" class="btn control-btn reset">
+                                <i class="fas fa-redo"></i> Làm lại
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="question-container">
+                        <div class="question-header">
+                            <span class="question-number" id="question-number">Câu 1:</span>
+                            <span class="question-group" id="question-group">Nhóm trung bình</span>
+                        </div>
+                        <h2 id="question">Câu hỏi sẽ xuất hiện ở đây...</h2>
+                        <div class="answers-container" id="answers-container">
+                            <!-- Các đáp án sẽ được thêm vào đây bằng JavaScript -->
+                        </div>
+                    </div>
+
+                    <div class="quiz-footer">
+                        <button id="prev-btn" class="btn nav-btn">
+                            <i class="fas fa-arrow-left"></i> Câu trước
+                        </button>
+                        
+                        <div class="answer-controls">
+                            <button id="submit-btn" class="btn submit-btn">
+                                <i class="fas fa-check-circle"></i> Kiểm tra đáp án
+                            </button>
+                            
+                            <button id="show-answer-btn" class="btn show-answer-btn">
+                                <i class="fas fa-lightbulb"></i> Xem đáp án
+                            </button>
+                        </div>
+                        
+                        <button id="next-btn" class="btn nav-btn">
+                            Câu tiếp theo <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="result-container" id="result-container" style="display: none;">
+                        <h3><i class="fas fa-chart-bar"></i> Kết quả bài kiểm tra</h3>
+                        <div class="result-summary" id="result-summary"></div>
+                        <div class="score-breakdown" id="score-breakdown"></div>
+                        <button id="review-btn" class="btn review-btn">
+                            <i class="fas fa-search"></i> Xem lại các câu sai
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p><i class="fas fa-graduation-cap"></i> Bộ câu hỏi ôn thi Triết học Mác - Lênin &copy; 2025 - 150 câu hỏi</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
